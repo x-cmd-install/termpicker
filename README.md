@@ -14,14 +14,14 @@ x install termpicker
 
 ## Code insight
 
-Total: **2,650** lines of code across **36** files in the top 5 languages.
+Total: **2,665** lines of code across **35** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,587 | 279 | 438 | 32 |
+| Go | 2,602 | 276 | 437 | 31 |
 | Sh | 49 | 14 | 15 | 1 |
 | Dockerfile | 14 | 5 | 5 | 1 |
-| Markdown | 0 | 44 | 17 | 1 |
+| Markdown | 0 | 41 | 15 | 1 |
 | Text | 0 | 19 | 5 | 1 |
 
 ## Source
@@ -31,8 +31,8 @@ Total: **2,650** lines of code across **36** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.5.2` (2026-06-24)
-- **Last commit**: 2026-06-24
+- **Latest**: `v1.5.3` (2026-12-05)
+- **Last commit**: 2026-11-26
 - **Assets in release**: 9
 
 ## Popularity
@@ -41,32 +41,32 @@ Total: **2,650** lines of code across **36** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 30 · **Open PRs**: 1 · **Closed issues**: 12 · **Open issues**: 2 · **Commits**: 150
+- **Releases**: 19 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 13 · **Open issues**: 1 · **Commits**: 151
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-08 | 1 | 2 | 1 | 1 | 1 | 2 |
-| 360d | 2025-12-10 | 1 | 2 | 1 | 5 | 2 | 2 |
-| last720d | 2024-12-15 | 9 | 8 | 1 | 11 | 2 | 58 |
+| 30d | 2026-11-06 | 1 | 1 | 0 | 1 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 1 | 0 | 1 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 1 | 0 | 1 | 0 | 0 |
+| last180d | 2026-06-09 | 2 | 3 | 0 | 2 | 0 | 0 |
+| 360d | 2025-12-11 | 2 | 3 | 0 | 6 | 1 | 0 |
+| last720d | 2024-12-16 | 10 | 9 | 0 | 12 | 1 | 59 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [termpicker_1.5.2_checksums.txt](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.2/termpicker_1.5.2_checksums.txt) | 768 B | `other` |
-| [termpicker_Darwin_arm64.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.2/termpicker_Darwin_arm64.tar.gz) | 2.2 MiB | `native/darwin/arm64` |
-| [termpicker_Darwin_x86_64.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.2/termpicker_Darwin_x86_64.tar.gz) | 2.3 MiB | `native/darwin/x64` |
-| [termpicker_Linux_arm64.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.2/termpicker_Linux_arm64.tar.gz) | 1.9 MiB | `native/linux/arm64` |
-| [termpicker_Linux_i386.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.2/termpicker_Linux_i386.tar.gz) | 2.2 MiB | `native/linux/x86` |
-| [termpicker_Linux_x86_64.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.2/termpicker_Linux_x86_64.tar.gz) | 2.2 MiB | `native/linux/x64` |
-| [termpicker_Windows_arm64.zip](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.2/termpicker_Windows_arm64.zip) | 2.2 MiB | `native/win/arm64` |
-| [termpicker_Windows_i386.zip](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.2/termpicker_Windows_i386.zip) | 2.3 MiB | `native/win/x64` |
-| [termpicker_Windows_x86_64.zip](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.2/termpicker_Windows_x86_64.zip) | 2.2 MiB | `native/win/x64` |
+| [termpicker_1.5.3_checksums.txt](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_1.5.3_checksums.txt) | 768 B | `other` |
+| [termpicker_Darwin_arm64.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Darwin_arm64.tar.gz) | 2.4 MiB | `native/darwin/arm64` |
+| [termpicker_Darwin_x86_64.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Darwin_x86_64.tar.gz) | 2.6 MiB | `native/darwin/x64` |
+| [termpicker_Linux_arm64.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Linux_arm64.tar.gz) | 2.1 MiB | `native/linux/arm64` |
+| [termpicker_Linux_i386.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Linux_i386.tar.gz) | 2.4 MiB | `native/linux/x86` |
+| [termpicker_Linux_x86_64.tar.gz](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Linux_x86_64.tar.gz) | 2.4 MiB | `native/linux/x64` |
+| [termpicker_Windows_arm64.zip](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Windows_arm64.zip) | 2.4 MiB | `native/win/arm64` |
+| [termpicker_Windows_i386.zip](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Windows_i386.zip) | 2.6 MiB | `native/win/x64` |
+| [termpicker_Windows_x86_64.zip](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Windows_x86_64.zip) | 2.4 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for termpicker lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:16:37Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:02:11Z._
