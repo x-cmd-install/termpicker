@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2701188,
       "digest": "sha256:03f490a8495f031a5e0e0c4a16694db660dc1b77f8ecef62d85a7625da1da85a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-05T21:14:23Z",
       "updated_at": "2026-12-05T21:14:24Z",
       "browser_download_url": "https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Darwin_x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2474171,
       "digest": "sha256:7174d979a3b8b6c67923d1fb0f3c1c005bdc3de4821b481c5cae991e341e9568",
-      "download_count": 20,
+      "download_count": 24,
       "created_at": "2026-12-05T21:14:23Z",
       "updated_at": "2026-12-05T21:14:24Z",
       "browser_download_url": "https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Linux_x86_64.tar.gz"
