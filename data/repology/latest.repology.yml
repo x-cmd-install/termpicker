@@ -2,8 +2,8 @@
   srcname: termpicker-bin
   binname: termpicker-bin
   visiblename: termpicker-bin
-  version: 1.5.2
-  origversion: 1.5.2-1
+  version: 1.5.3
+  origversion: 1.5.3-1
   status: newest
   summary: A color picker for the terminal
   maintainers:
@@ -23,10 +23,21 @@
     - chaussebenjamin@aur
   licenses:
     - beerware
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: termpicker
   visiblename: termpicker
   version: 1.5.2
+  origversion: null
+  status: outdated
+  summary: Color picker for the terminal
+  maintainers:
+    - yiyu@yiyuzhou.io
+  licenses:
+    - Beerware
+- repo: nix_unstable
+  srcname: termpicker
+  visiblename: termpicker
+  version: 1.5.3
   origversion: null
   status: newest
   summary: Color picker for the terminal
