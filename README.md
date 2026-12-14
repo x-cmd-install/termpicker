@@ -47,12 +47,12 @@ Total: **2,665** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 1 | 0 | 1 | 0 | 1 |
-| last60d | 2026-10-14 | 1 | 1 | 0 | 1 | 0 | 1 |
-| 90d | 2026-09-14 | 1 | 1 | 0 | 1 | 0 | 1 |
-| last180d | 2026-06-16 | 2 | 3 | 0 | 2 | 0 | 3 |
-| 360d | 2025-12-18 | 2 | 3 | 0 | 6 | 0 | 3 |
-| last720d | 2024-12-23 | 9 | 7 | 0 | 12 | 1 | 42 |
+| 30d | 2026-11-14 | 1 | 1 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-15 | 1 | 1 | 0 | 1 | 0 | 1 |
+| 90d | 2026-09-15 | 1 | 1 | 0 | 1 | 0 | 1 |
+| last180d | 2026-06-17 | 2 | 3 | 0 | 2 | 0 | 3 |
+| 360d | 2025-12-19 | 2 | 3 | 0 | 6 | 0 | 3 |
+| last720d | 2024-12-24 | 9 | 7 | 0 | 12 | 1 | 42 |
 
 ## Release assets
 
@@ -68,6 +68,14 @@ Total: **2,665** lines of code across **35** files in the top 5 languages.
 | [termpicker_Windows_i386.zip](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Windows_i386.zip) | 2.6 MiB | `native/win/x64` |
 | [termpicker_Windows_x86_64.zip](https://github.com/ChausseBenjamin/termpicker/releases/download/v1.5.3/termpicker_Windows_x86_64.zip) | 2.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/termpicker). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.5.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for termpicker lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `termpicker` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +85,4 @@ Install metadata for termpicker lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:14:25Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:47:34Z._
