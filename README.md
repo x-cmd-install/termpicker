@@ -47,12 +47,12 @@ Total: **2,665** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 1 | 1 | 0 | 1 | 0 | 1 |
-| 90d | 2026-09-22 | 1 | 1 | 0 | 1 | 0 | 1 |
-| last180d | 2026-06-24 | 2 | 1 | 0 | 1 | 0 | 1 |
-| 360d | 2025-12-26 | 2 | 3 | 0 | 6 | 0 | 3 |
-| last720d | 2024-12-31 | 9 | 7 | 0 | 12 | 1 | 42 |
+| 30d | 2026-11-22 | 1 | 1 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 1 | 1 | 0 | 1 | 0 | 1 |
+| 90d | 2026-09-23 | 1 | 1 | 0 | 1 | 0 | 1 |
+| last180d | 2026-06-25 | 1 | 1 | 0 | 1 | 0 | 1 |
+| 360d | 2025-12-27 | 2 | 3 | 0 | 6 | 0 | 3 |
+| last720d | 2025-01-01 | 9 | 7 | 0 | 12 | 1 | 42 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for termpicker lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:39:49Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:10:20Z._
